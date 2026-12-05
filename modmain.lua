@@ -17,7 +17,6 @@ function string:trip_that_prefix()
     return self:sub(#DEFAULT_PREFIX + 1)
 end
 
--- Definitions and files both use yoco_, including build.bin inside each ZIP.
 modimport("scripts/allskins/permissions.lua")
 modimport("skinloader/skinloader.lua")
 _ModdedCurios = require("allskins/clothing")
