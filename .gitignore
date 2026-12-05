@@ -1,0 +1,13 @@
+# Local tools and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+work/
+outputs/
+
+# anim/dynamic/*.zip are required game assets and must be tracked.

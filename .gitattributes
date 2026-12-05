@@ -1,0 +1,9 @@
+* text=auto
+*.lua text eol=lf
+*.md text eol=lf
+*.xml text eol=lf
+*.json text eol=lf
+*.dyn binary
+*.tex binary
+*.zip binary
+*.png binary
